@@ -1,0 +1,219 @@
+.intro {
+  position: relative;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    padding: 110px 0;
+    color: $white;
+    &-content {
+      position: relative;
+    }
+  }
+}
+// 930px
+@mixin intro-md-lg {
+  .intro {
+    &__inner {
+      padding: 90px 0;
+    }
+  }
+}
+// 540px
+@mixin intro-xsm-sm {
+  .intro {
+    &__inner {
+      text-align: center;
+    }
+  }
+}
+.contact {
+  padding: 100px 0;
+  &__inner {
+    &-title {
+      text-align: center;
+      margin-bottom: 50px;
+      p {
+        color: $gray;
+      }
+    }
+    h3 {
+      margin-bottom: 20px;
+    }
+  }
+  &Form {
+    padding: 38px 50px 50px;
+    background: #f9f9fb;
+    border-radius: 30px;
+    &__row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    &__foot {
+      display: flex;
+    }
+    .input {
+      width: calc(50% - 15px);
+      max-width: 494px;
+      margin: 12px 0;
+      &.big {
+        width: 100%;
+        max-width: unset;
+      }
+    }
+  }
+}
+// 1180px
+@mixin contact-xlg-xxlg {
+  .contact {
+    padding: 80px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 40px;
+      }
+    }
+    &Form {
+      padding: 28px 40px 40px;
+      border-radius: 24px;
+    }
+  }
+}
+// 930px
+@mixin contact-md-lg {
+  .contact {
+    padding: 60px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+      }
+    }
+    &Form {
+      padding: 22px 30px 30px;
+      border-radius: 20px;
+      &__row {
+        margin-bottom: 20px;
+      }
+      .input {
+        width: calc(50% - 10px);
+        margin: 8px 0;
+      }
+    }
+  }
+}
+// 750px
+@mixin contact-sm-md {
+  .contact {
+    &Form {
+      padding: 12px 20px 20px;
+      border-radius: 12px;
+      &__row {
+        margin-bottom: 20px;
+      }
+      .input {
+        width: calc(50% - 8px);
+        margin: 8px 0;
+      }
+    }
+  }
+}
+// 540px
+@mixin contact-xsm-sm {
+  .contact {
+    padding: 40px 0;
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+        h3 {
+          margin-bottom: 12px;
+        }
+      }
+    }
+    &Form {
+      padding: 24px 20px;
+      &__row {
+        flex-direction: column;
+      }
+      .input {
+        width: 100%;
+        max-width: unset;
+        margin: 0 0 12px 0;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+.join {
+  position: relative;
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    img {
+      @include fullImage;
+    }
+  }
+  &__inner {
+    padding: 100px 0;
+    color: $white;
+    &-content {
+      position: relative;
+      max-width: 898px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    h3 {
+      color: $white2;
+      margin-bottom: 20px;
+    }
+  }
+}
+// 930px
+@mixin join-md-lg {
+  .join {
+    &__inner {
+      padding: 80px 0;
+    }
+  }
+}
+// 540px
+@mixin join-xsm-sm {
+  .join {
+    &__bg {
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          180deg,
+          rgba(16, 24, 40, 0.24) 0%,
+          rgba(16, 24, 40, 0.8) 100%
+        );
+        content: "";
+      }
+    }
+    &__inner {
+      padding: 55px 0;
+      h3 {
+        margin-bottom: 14px;
+      }
+    }
+  }
+}
